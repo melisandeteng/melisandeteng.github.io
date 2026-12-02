@@ -6,12 +6,6 @@
     source: ai
     name: ai-google-scholar
     type: ai
-- name: Twitter
-  link: https://twitter.com/melisandeteng
-  icon:
-    source: fa
-    name: fa-twitter
-    type: fab
 - name: GitHub
   link: https://github.com/melisandeteng
   icon:
@@ -20,7 +14,7 @@
     type: fab
 
 - name: Email
-  link: mailto:tengmeli@mila.quebec
+  link: mailto:melisande.teng@di.ku.dk
   icon:
     source: fa
     name: fa-envelope
